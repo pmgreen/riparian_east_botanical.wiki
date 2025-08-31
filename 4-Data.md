@@ -1,4 +1,10 @@
-Fields collected through the QField app. There are two sets of fields, one for **subplots** and the other for **plants**. 
+Fields collected through the QField app. See below for the tried-and-true paper data sheet, which this is attempting to digitize. 
+
+There are two sets of fields, one for **subplots** and the other for **plants**. The unique subplot id (called `uuid`) is how they are linked. One subplot can link to many plants: 
+
+<img width="250" alt="image" src="https://github.com/user-attachments/assets/9d1b2f7c-83e3-4510-a56f-c000142169f5" />
+
+***
 
 ### Plant data collected
 | field | note |
@@ -26,7 +32,7 @@ Fields collected through the QField app. There are two sets of fields, one for *
 ### Subplot data collected
 | field | note |
 | ------------- | ------------- |
-| subplot_uuid | this is the unique identifier for the plot that links to plant data (one plot can link to many plants) |
+| subplot_uuid | this is the unique identifier for the plot that links to plant data |
 | transect | |
 | subplot | |
 | status | |
@@ -40,3 +46,12 @@ Fields collected through the QField app. There are two sets of fields, one for *
 | notes | |
 | finished | |
 | other_surveyors | |
+
+***
+
+### Paper data sheet
+
+Note that data for subplots and individual plants are combined in the same row. An app needs to separate them to keep the data clean.
+
+<img width="959" height="455" alt="survey_worksheet" src="https://github.com/user-attachments/assets/a169be46-0afc-43da-a906-41b3804673bc" />
+
