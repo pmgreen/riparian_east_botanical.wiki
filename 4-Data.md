@@ -1,6 +1,7 @@
-Fields collected through the QField app. There are two sets of fields, one for subplots and the other for plants. 
+Fields collected through the QField app. There are two sets of fields, one for **subplots** and the other for **plants**. 
 
-| plant data | note |
+### Plant data collected
+| field | note |
 | ------------- | ------------- |
 | fid | auto-generated |
 | name | |
@@ -21,8 +22,11 @@ Fields collected through the QField app. There are two sets of fields, one for s
 | plant_status | |
 | species_status | |
 
-| nubplot data | notes |
+
+### Subplot data collected
+| field | note |
 | ------------- | ------------- |
+| subplot_uuid | this is the unique identifier for the plot that links to plant data (one plot can link to many plants) |
 | transect | |
 | subplot | |
 | status | |
