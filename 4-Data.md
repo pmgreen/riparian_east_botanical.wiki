@@ -49,7 +49,7 @@ There are two sets of fields, one for **subplots** and the other for **plants**.
 
 ***
 
-### Paper data sheet
+### OG paper data sheet
 
 Note that data for subplots and individual plants are combined in the same row. An app needs to separate them to keep the data clean.
 
