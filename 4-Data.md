@@ -1,4 +1,4 @@
-Fields collected through the QField app. See below for the tried-and-true paper data sheet, which this is attempting to digitize. 
+Data collected through the QField app. See below for the tried-and-true paper data sheet, which this is attempting to digitize. 
 
 There are two sets of fields, one for **subplots** and the other for **plants**. The unique subplot id (called `uuid`) is how they are linked. One subplot can link to many plants: 
 
