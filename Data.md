@@ -55,5 +55,5 @@ Note that data for subplots and individual plants are combined in the same row. 
 
 <img width="75%" alt="survey_worksheet" src="https://github.com/user-attachments/assets/a169be46-0afc-43da-a906-41b3804673bc" />
 
-#### Analysis
+#### Re-thinking it for an app
 <img width="75%" alt="image" src="https://github.com/user-attachments/assets/ee1e5e78-8891-4ece-a908-f7cbe55b096d" />
