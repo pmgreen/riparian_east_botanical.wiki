@@ -53,5 +53,7 @@ There are two sets of fields, one for **subplots** and the other for **plants**.
 
 Note that data for subplots and individual plants are combined in the same row. An app needs to separate them to keep the data clean.
 
-<img width="959" height="455" alt="survey_worksheet" src="https://github.com/user-attachments/assets/a169be46-0afc-43da-a906-41b3804673bc" />
+<img width="75%" alt="survey_worksheet" src="https://github.com/user-attachments/assets/a169be46-0afc-43da-a906-41b3804673bc" />
 
+#### Analysis
+<img width="75%" alt="image" src="https://github.com/user-attachments/assets/ee1e5e78-8891-4ece-a908-f7cbe55b096d" />
