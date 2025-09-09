@@ -1,13 +1,14 @@
 The data collection form is configured in the Clipboard layer > properties > Attributes Form
 
-## QGIS Desktop
+# QGIS Desktop
 
-#### Survey area (map)
+## map
 
 Note: subplots are actually 1 x 1 meter plots. They have been elongated to rectangles in the app to make them easier to interact with on mobile devices. 
 
 <img width="50%" alt="image" src="https://github.com/user-attachments/assets/3ad7e081-f48b-4e97-ab37-e0e8245e5bc6" />
 
+## form
 
 #### Survey data
 <img width="60%" alt="fopos_botanical_qgis_survey_tab" src="https://github.com/user-attachments/assets/6b753e66-99b2-4f14-8000-5ed97382935d" />
@@ -26,4 +27,4 @@ Total percentage must be 100%
 
 <img width="60%" alt="fopos_botanical_qgis_cover_tab" src="https://github.com/user-attachments/assets/7b7d3ce6-816f-40ad-b4e1-ed304504fad4" />
 
-## Android Phone
+# Android Phone
