@@ -2,6 +2,13 @@ The data collection form is configured in the Clipboard layer > properties > Att
 
 ## QGIS Desktop
 
+#### Survey area (map)
+
+Note: subplots are actually 1 x 1 meter plots. They have been elongated to rectangles in the app to make them easier to interact with on mobile devices. 
+
+<img width="50%" alt="image" src="https://github.com/user-attachments/assets/3ad7e081-f48b-4e97-ab37-e0e8245e5bc6" />
+
+
 #### Survey data
 <img width="60%" alt="fopos_botanical_qgis_survey_tab" src="https://github.com/user-attachments/assets/6b753e66-99b2-4f14-8000-5ed97382935d" />
 
