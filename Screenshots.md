@@ -26,5 +26,3 @@ Note: subplots are actually 1 x 1 meter plots. They have been elongated to recta
 Cover within a subplot. Total percentage must be exactly 100%.
 
 <img width="60%" alt="fopos_botanical_qgis_cover_tab" src="https://github.com/user-attachments/assets/7b7d3ce6-816f-40ad-b4e1-ed304504fad4" />
-
-# Android Phone
