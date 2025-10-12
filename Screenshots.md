@@ -1,6 +1,6 @@
 The app includes a map and four tabs: survey, subplot, plants, cover
 
-<b>QGIS folks</b>: The data collection form is configured in the Clipboard layer > properties > Attributes Form
+<b>QGIS folks</b>: this is all with n the `Clipboard` layer > properties > Attributes Form
 
 ### Baseline Map
 Subplots are actually 1 x 1 meter plots; elongated to rectangles in the app to make them easier to interact with.
