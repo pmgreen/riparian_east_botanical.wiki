@@ -1,1 +1,1 @@
-Documentation for a Rutgers Environmental Stewards (RES) project emphasizing the utility of GIS for the riparian east botanical surveys run by Friends of Princeton Open Space (FOPOS). See the menu to the right.
+Documentation for a **Rutgers Environmental Stewards (RES)** project emphasizing the utility of GIS for the Riparian East botanical surveys run by Friends of Princeton Open Space (FOPOS). See the menu to the right.
