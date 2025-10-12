@@ -1,14 +1,8 @@
 The data collection form is configured in the Clipboard layer > properties > Attributes Form
 
-# QGIS Desktop
-
-## map
-
-Note: subplots are actually 1 x 1 meter plots. They've been elongated to rectangles in the app to make them easier to interact with on mobile devices. 
-
-| desktop                | phone              | note |
+| desktop (QGIS)         | phone (QField app) | note |
 | ---------------------- | ---------------------- | --- |
-| <img width="100%" alt="image" src="https://github.com/user-attachments/assets/3ad7e081-f48b-4e97-ab37-e0e8245e5bc6" /> | <img width="40%" alt="Screenshot_20251012-153041 QField" src="https://github.com/user-attachments/assets/47ccc03d-f8ac-4211-b637-1273150bb32b" /> | baseline map of the Riparian East project area |
+| <img width="100%" alt="image" src="https://github.com/user-attachments/assets/3ad7e081-f48b-4e97-ab37-e0e8245e5bc6" /> | <img width="40%" alt="Screenshot_20251012-153041 QField" src="https://github.com/user-attachments/assets/47ccc03d-f8ac-4211-b637-1273150bb32b" /> | The baseline map of the Riparian East project area. Subplots are actually 1 x 1 meter plots. They've been elongated to rectangles in the app to make them easier to interact with on mobile devices.  |
 
 
 #### Survey data
