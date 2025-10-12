@@ -1,4 +1,4 @@
-The app includes a map and four tabs...
+The app includes a map and four tabs: survey, subplot, plants, cover
 
 <b>QGIS folks</b>: The data collection form is configured in the Clipboard layer > properties > Attributes Form
 
